@@ -1,0 +1,123 @@
+@import "tailwindcss";
+
+:root {
+  --airport-orange: #FF6B00;
+  --airport-blue: #003366;
+  --airport-black: #1A1A1A;
+  --airport-light-blue: #0066CC;
+  --airport-gray: #F5F5F5;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #003366 0%, #1A1A1A 100%);
+  min-height: 100vh;
+}
+
+.sgs-gradient {
+  background: linear-gradient(135deg, #FF6B00 0%, #003366 50%, #1A1A1A 100%);
+}
+
+.sgs-orange {
+  color: #FF6B00;
+}
+
+.sgs-blue {
+  color: #003366;
+}
+
+.sgs-black {
+  color: #1A1A1A;
+}
+
+.bg-sgs-orange {
+  background-color: #FF6B00;
+}
+
+.bg-sgs-blue {
+  background-color: #003366;
+}
+
+.bg-sgs-black {
+  background-color: #1A1A1A;
+}
+
+.border-sgs-orange {
+  border-color: #FF6B00;
+}
+
+.border-sgs-blue {
+  border-color: #003366;
+}
+
+.hover-bg-sgs-orange:hover {
+  background-color: #FF6B00;
+}
+
+.hover-bg-sgs-blue:hover {
+  background-color: #003366;
+}
+
+.card-shadow {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.15);
+}
+
+.glass-effect {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.table-header {
+  background: linear-gradient(90deg, #003366 0%, #FF6B00 100%);
+  color: white;
+}
+
+.upload-zone {
+  border: 2px dashed #FF6B00;
+  transition: all 0.3s ease;
+}
+
+.upload-zone:hover {
+  border-color: #003366;
+  background-color: rgba(255, 107, 0, 0.05);
+}
+
+.upload-zone.drag-over {
+  border-color: #003366;
+  background-color: rgba(0, 51, 102, 0.1);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #FF6B00 0%, #003366 100%);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #003366;
+}
